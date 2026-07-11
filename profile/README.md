@@ -35,4 +35,4 @@ Florence, kod sürdürülebilirliği ve modüler yapı odaklı sektör standartl
 Yerel ortamda ön yüzleri test etmek için repoyu bilgisayarınıza klonlayabilirsiniz:
 
 ```bash
-git clone [https://github.com/KULLANICI_ADI/florence.git](https://github.com/KULLANICI_ADI/florence.git)
+git clone [https://github.com/project-florence/florence.git](https://github.com/project-florence/florence.git)
