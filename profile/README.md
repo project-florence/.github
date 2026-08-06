@@ -30,4 +30,4 @@ Florence; hisse senetleri, döviz kurları, kıymetli metaller ve makroekonomik 
 
 ## Lisans
 
-Projeler [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) ile lisanslıdır.
+Projeler [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) ile lisanslıdır.
