@@ -1,38 +1,33 @@
-# Florence
+<p align="center">
+  <picture>
+    <img src="https://raw.githubusercontent.com/project-florence/web/main/src/assets/florence_logo.svg" width="90" height="90" alt="Florence">
+  </picture>
+</p>
 
-Florence, yatırım yapılabilir şirketler hakkında risk analizi ve puanlama sunan kapsamlı bir finansal analiz platformudur. Uygulama, doğrudan alım-satım işlemine (trading) izin vermeyen; bunun yerine veriye dayalı öngörüler, dinamik takipler ve kişiselleştirilmiş risk değerlendirmeleri ile kullanıcının rasyonel ve profesyonel yatırım kararları almasını sağlayan bir "gözlem ve strateji" terminali olarak kurgulanmıştır.
+<h1 align="center">Florence</h1>
 
-## 📱 Platformlar
+<p align="center">
+  <strong>Akıllı Yatırım Asistanı</strong> — Gerçek zamanlı piyasa verileri, yapay zekâ destekli analizler ve sanal portföy yönetimi.
+</p>
 
-Proje, kullanıcıların finansal verilerine her ortamdan ulaşabilmesi için çoklu platform (cross-platform) ekosistemi olarak tasarlanmıştır:
-*   **Android (Mobil):** Hareket halindeyken dinamik takip ve hızlı analiz için optimize edilmiş mobil arayüz.
-*   **Web Terminali:** Detaylı grafik incelemeleri ve tarayıcı tabanlı geniş ekran analizleri için tasarlanmış web yüzü.
-*   **Masaüstü (Desktop):** Çoklu monitör desteği ve profesyonel düzeyde veri takibi isteyen kullanıcılar için geliştirilecek yerel (native) masaüstü yazılımı.
+---
 
-## 🎯 Temel Modüller ve Özellikler
+Florence; hisse senetleri, döviz kurları, kıymetli metaller ve makroekonomik göstergeleri tek bir platformda izleyen, yapay zekâ destekli raporlar ve simülasyonlarla yatırımcıların veriye dayalı kararlar almasına yardımcı olan akıllı bir yatırım asistanıdır.
 
-*   **Scout (Analiz Motoru):** Kullanıcının girdiği "Bütçe", "Vade (Kısa, Orta, Uzun)" ve "Risk Toleransı" parametrelerini arka planda işleyerek rasyonel, puanlanmış hisse portföyü önerileri sunan akıllı filtreleme algoritması.
-*   **Watchlist (Takip Listesi):** Kullanıcının mercek altına aldığı şirketlerin güncel durumlarının ve sektörel hareketlerinin tek bir ekrandan dinamik olarak takip edildiği modül.
-*   **Kullanıcı Profili:** Kişisel ayarların, portföy stratejilerinin ve genel sistem davranışının yönetildiği kontrol paneli.
+## Projeler
 
-## 🏗️ Mimari ve Teknolojiler
+- **[web](https://github.com/project-florence/web)** — Pazar panosu, etkileşimli grafikler, simülasyonlar, sanal portföyler ve takip listesinden oluşan web arayüzü.
+- **[backend](https://github.com/project-florence/backend)** — Piyasa verisi toplama, haber analizi, rapor ve simülasyon motoru ile sanal portföy muhasebesini içeren API sunucusu.
 
-Florence, kod sürdürülebilirliği ve modüler yapı odaklı sektör standartlarında inşa edilmektedir.
+## Özellikler
 
-**Android İstemcisi:**
-*   **Dil:** Java
-*   **Mimari:** MVVM (Model-View-ViewModel) - Ekran tasarımı (View) ile veri ve iş mantığının (ViewModel) birbirinden tamamen izole edildiği, çökme direncine sahip modern bellek mimarisi.
-*   **Ağ Katmanı:** Retrofit
-*   **Arayüz (UI/UX):** Koyu antrasit tema (Dark Theme) odaklı, göz yormayan, profesyonel bir finansal arayüz tasarımı.
+- **📊 Pazar Panosu** — Hisse senetleri, döviz, kıymetli metaller ve makro göstergeler
+- **🤖 Yapay Zekâ Danışmanı** — Kişiselleştirilmiş öneriler ve otomatik raporlar
+- **📈 Etkileşimli Grafikler** — Çoklu zaman dilimli mum grafikleri
+- **🎮 Pazar Simülasyonları** — Strateji stres testleri
+- **💰 Sanal Portföyler** — XU100 kıyaslamalı performans takibi
+- **🌐 Çok Dilli Arayüz** — Türkçe ve İngilizce destek
 
-**Web ve Masaüstü İstemcileri:**
-*   *Bu platformlar için teknoloji yığınları (stack) ve mimari detaylar projenin ilerleyen fazlarında bu dokümana eklenecektir.*
+## Lisans
 
-## 🚀 Kurulum
-
-*(Not: Projenin Backend/API mimarisi geliştirme aşamasında olduğu için, ağ bağlantıları ve sunucu konfigürasyon adımları API entegrasyonu tamamlandığında buraya eklenecektir.)*
-
-Yerel ortamda ön yüzleri test etmek için repoyu bilgisayarınıza klonlayabilirsiniz:
-
-```bash
-git clone [https://github.com/project-florence/florence.git](https://github.com/project-florence/florence.git)
+Projeler [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) ile lisanslıdır.
